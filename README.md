@@ -36,11 +36,7 @@ The sample focuses on responsive design patterns using Syncfusion Blazor compone
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `BlazorApp__MediaQuery` project directory.
-
-```bash
-cd BlazorApp__MediaQuery
-```
+3. Ensure you are in the repository root directory, where the `BlazorApp__MediaQuery.csproj` file is located.
 4. Restore project dependencies:
 
 ```bash
